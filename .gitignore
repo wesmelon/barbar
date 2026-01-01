@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Data
+data/videos/
+data/labels/*.json
+data/checkpoints/*.pth
+*.mp4
+*.avi
+*.mov
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Training outputs
+runs/
+outputs/
+logs/
+wandb/
+
+# Keep structure
+!data/.gitkeep
+!data/videos/.gitkeep
+!data/labels/.gitkeep
+!data/checkpoints/.gitkeep
